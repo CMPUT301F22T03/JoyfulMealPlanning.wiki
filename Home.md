@@ -1,6 +1,6 @@
 Welcome to the JoyfulMealPlanning wiki!
 # Team Members
-* Name: Qiaosong Deng | ccid: qiaosong
+* Name: Qiaosong Deng | CCID: qiaosong
 
 
 # Meeting Time

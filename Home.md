@@ -3,6 +3,7 @@ Welcome to the JoyfulMealPlanning wiki!
 | Name  | CCID | Email |
 | ------------- | ------------- | ------------- |
 | Qiaosong Deng  | qiaosong  | qiaosong@ualberta.ca  |
+| Fan Zhu | fzhu | fzhu@ualberta.ca
 | Content Cell  | Content Cell  | Content Cell  |
 
 # Meeting Time

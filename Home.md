@@ -5,6 +5,7 @@ Welcome to the JoyfulMealPlanning wiki!
 | Qiaosong Deng  | qiaosong  | qiaosong@ualberta.ca  |
 | Fan Zhu | fzhu | fzhu@ualberta.ca|
 | Zhaoqi Ma  | zm5  | zm5@ualberta.ca |
+| Mashiad Hasan | mashiad | mashiad@ualberta.ca|
 
 # Meeting Time
 * [2022.10.07](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/Meeting-@-2022.10.07)

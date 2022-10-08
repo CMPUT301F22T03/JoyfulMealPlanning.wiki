@@ -11,7 +11,7 @@
 2. Start on and try to finish the Backlog.
 3. Distribute the works regarding UI mock-ups & storyboard sequences, object-oriented analysis (with CRC cards), and UML diagram (if required).
 
-Discussion log:
+# Discussion log:
 1. Mashiad, Fan, and Qiaosong discussed and suggested the results for Ingredient Storage stories.
 2. Mashiad, Fan, Qiaosong, and Yuxuan discussed and suggested the results for Recipes stories.
 3. The team decided to complete the whole document and then choose the best story entries.

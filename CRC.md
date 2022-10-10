@@ -27,3 +27,15 @@ Responsibilities:
 
 Collaborators:
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+
+## Ingredient List
+
+Responsibilities:
+* Stores a list of ingredients to display separately
+  * brief description
+  * best before date
+  * location
+  * amount
+  * unit
+  * ingredient category
+  

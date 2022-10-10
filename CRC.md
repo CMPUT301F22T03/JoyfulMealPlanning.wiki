@@ -12,6 +12,7 @@ Responsibilities:
 
 Collaborators:
 * [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
+* [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
 
 ## Recipe
 Responsibilities:
@@ -49,6 +50,10 @@ Responsibilities:
 
 * Allows ingredients to be deleted from the list
 
+Collaborators:
+* [Edit Ingredient Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-ingredient-fragment)
+* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+
 ## Edit Ingredient Fragment
 Responsibilities:
 * Allows user input to edit ingredient details
@@ -66,3 +71,4 @@ Responsibilities:
 
 Collaborators:
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+

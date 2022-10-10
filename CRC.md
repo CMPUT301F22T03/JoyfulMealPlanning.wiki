@@ -50,6 +50,7 @@ Responsibilities:
 * Allows ingredients to be deleted from the list
 
 ## Edit Ingredient Fragment
+Responsibilities:
 * Allows user input to edit ingredient details
   * brief description
   * best before date
@@ -62,3 +63,6 @@ Responsibilities:
   * Ensure location, category and unit are less than 20 characters.
   * Ensure best before date is a valid date.
   * Ensure amount is a valid Double.
+
+Collaborators:
+* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)

@@ -2,5 +2,6 @@
 ## Ingredient
 Responsibilities:
 * AB
+
 Collaborators:
 * ABC

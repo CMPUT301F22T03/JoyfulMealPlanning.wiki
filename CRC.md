@@ -11,7 +11,7 @@ Responsibilities:
 
 
 Collaborators:
-* ABC
+* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
 
 ## Recipe
 Responsibilities:

@@ -11,9 +11,6 @@ Story size:   3                  Risk level: M
 * US 01.02.01 (H)
 As a meal planner, I want to view an ingredient and its details.
 Story size: 1                    Risk level: L
-* US 01.03.01 (F)
-As a meal planner, I want to edit the details of an ingredient.
-Story size:   2                 Risk level: M
 * US 01.04.01 (H)
 As a meal planner, I want to delete an ingredient.
 Story size:  2                   Risk level: L

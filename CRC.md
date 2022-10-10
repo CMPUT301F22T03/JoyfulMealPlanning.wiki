@@ -28,6 +28,7 @@ Responsibilities:
 
 Collaborators:
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+* [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo)
 
 ## Ingredient List
 
@@ -72,3 +73,10 @@ Responsibilities:
 Collaborators:
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
 
+## Photo
+Responsibilities:
+
+* Maintains data for a digital image
+
+Collaborators:
+* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)

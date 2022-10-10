@@ -97,13 +97,17 @@ Collaborators:
 
 ## Shopping List
 Responsibilities:
-* Display a list of ingredients that need to be purchased based on the difference between storage amount and meal plan.
-* 
-Collaborators:
+* Display a list of ingredients that need to be purchased based on the difference between the storage amount and meal plan.
+* Amount of items inside the list can be decreased and items get deleted once the amount reaches 0.
 
+Collaborators:
+* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
 
 ## Edit Ingredient Fragment
 Responsibilities:
+* Automatically determines whether this fragment is used to edit existing or add a new ingredient.
+* Displays existing details of the selected [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) object if in edit mode.
+* Returns a complete [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) if this fragment is in add mode.
 * Allows user input to edit ingredient details
   * brief description
   * best before date
@@ -116,11 +120,11 @@ Responsibilities:
   * Ensure location, category and unit are less than 20 characters.
   * Ensure best before date is a valid date.
   * Ensure amount is a valid Double.
-* Automatically determines whether this fragment is used to edit existing or add a new ingredient.
 * Returns a complete [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) if this fragment is in add mode.
 
 Collaborators:
-* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+* [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
+* [Recipe List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-list)
 
 ## Edit Recipe Fragment
 Responsibilities:
@@ -134,7 +138,7 @@ Responsibilities:
   * comments
   * photograph
 * Allows the user to select multiple items from [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
-* Perform validation of the ingredient details
+* Perform validation of the recipe details
   * Ensure title is less than 30 characters.
   * Ensure preparation time is a valid time.
   * Ensure category is less than 20 characters.
@@ -145,6 +149,29 @@ Responsibilities:
 Collaborators:
 * [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
 * [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo)
+
+
+## View Shopping List Fragment
+Responsibility:
+* Automatically determines whether this fragment is used to view existing or add a picked-up new ingredient.
+* Allows the user to view ingredient details if in view mode
+  * brief description
+  * best before date
+  * location
+  * amount
+  * unit
+  * ingredient categorydetails
+* Prompts the user to enter deatils for the picked-up ingredient if in add mode
+* Perform validation of the ingredient details
+  * Ensure description is less than 30 characters.
+  * Ensure location, category and unit are less than 20 characters.
+  * Ensure best before date is a valid date.
+  * Ensure amount is a valid Double.
+* Returns a complete [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) object if this fragment is in add mode.
+
+Collaborators:
+* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+* [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
 
 ## Photo
 Responsibilities:

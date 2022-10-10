@@ -270,7 +270,7 @@ Collaborators:
 * [Meal Plan List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-list)
 * [Edit Meal Plan Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-meal-plan-fragment)
 
-##Shopping List Activity
+## Shopping List Activity
 
 Responsibilities:
 

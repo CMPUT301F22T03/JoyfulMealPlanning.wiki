@@ -38,4 +38,9 @@ Responsibilities:
   * amount
   * unit
   * ingredient category
+* Overflow menu
+  * View Ingredient button
+  * Edit Ingredient button
+    * Edit Ingredient Fragment
+  * Delete Ingredient button
   

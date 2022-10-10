@@ -12,3 +12,18 @@ Responsibilities:
 
 Collaborators:
 * ABC
+
+## Recipe
+Responsibilities:
+* Maintain details of a recipe
+  * title
+  * preparation time
+  * number of servings
+  * recipe category
+  * comments
+  * photograph
+  * list of ingredients
+  
+
+Collaborators:
+* ABC

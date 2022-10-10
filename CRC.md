@@ -271,7 +271,9 @@ Collaborators:
 * [Edit Meal Plan Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-meal-plan-fragment)
 
 ##Shopping List Activity
+
 Responsibilities:
+
 * Displays the existing shopping
 * Allows the user to view details of an ingredient via [View Shopping List Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#view-shopping-list-fragment)
 * Allows the user to pick up ingredients and store them in the ingredient list via [View Shopping List Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#view-shopping-list-fragment)

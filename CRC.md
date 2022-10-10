@@ -94,9 +94,35 @@ Responsibilities:
   * Ensure location, category and unit are less than 20 characters.
   * Ensure best before date is a valid date.
   * Ensure amount is a valid Double.
+* Automatically determines whether this fragment is used to edit existing or add a new ingredient.
+* Returns a complete [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) if this fragment is in add mode.
 
 Collaborators:
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+
+## Edit Recipe Fragment
+Responsibilities:
+* Automatically determines whether this fragment is used to edit existing or add a new ingredient.
+* Displays existing details of the selected [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) object if in edit mode.
+* Allows user input to edit recipe details
+  * title
+  * preparation time
+  * number of servings
+  * recipe category
+  * comments
+  * photograph
+* Allows the user to select multiple items from [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
+* Perform validation of the ingredient details
+  * Ensure title is less than 30 characters.
+  * Ensure preparation time is a valid time.
+  * Ensure category is less than 20 characters.
+  * Ensure comments is less than 1000 characters.
+  * Ensure photograph is selected from a file path and is a valid image file (.jpg, .png)
+* Returns a complete [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) object if this fragment is in add mode.
+
+Collaborators:
+* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
+* [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo)
 
 ## Photo
 Responsibilities:

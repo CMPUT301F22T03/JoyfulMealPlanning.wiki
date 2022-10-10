@@ -25,10 +25,22 @@ Responsibilities:
   * photograph
   * list of ingredients
   
-
 Collaborators:
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
 * [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo)
+
+## Meal Plan
+Responsibilities:
+* Maintain details of a meal plan
+  * title
+  * list of recipes 
+  * amount of each recipe
+  * list of ingredients
+
+Collaborators:
+* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
+* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+
 
 ## Ingredient List
 
@@ -51,6 +63,7 @@ the list should display some key elements from:
   * Delete Ingredient button
 
 * Allows ingredients to be deleted from the list
+* Allows sorting using different [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) attributes.
 
 Collaborators:
 * [Edit Ingredient Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-ingredient-fragment)
@@ -75,10 +88,19 @@ the list should display some key elements from:
   * Edit Recipe button
     * [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
   * Delete Recipe button
+* Allows sorting using different [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) attributes.
 
 Collaborators:
 * [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
 * [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
+
+
+## Shopping List
+Responsibilities:
+* Display a list of ingredients that need to be purchased based on the difference between storage amount and meal plan.
+* 
+Collaborators:
+
 
 ## Edit Ingredient Fragment
 Responsibilities:

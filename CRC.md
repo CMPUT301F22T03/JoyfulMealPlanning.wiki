@@ -48,3 +48,17 @@ Responsibilities:
   * Delete Ingredient button
 
 * Allows ingredients to be deleted from the list
+
+## Edit Ingredient Fragment
+* Allows user input to edit ingredient details
+  * brief description
+  * best before date
+  * location
+  * amount
+  * unit
+  * ingredient category
+* Perform validation of the ingredient details
+  * Ensure description is less than 30 characters.
+  * Ensure location, category and unit are less than 20 characters.
+  * Ensure best before date is a valid date.
+  * Ensure amount is a valid Double.

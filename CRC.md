@@ -80,3 +80,20 @@ Responsibilities:
 
 Collaborators:
 * [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
+
+# UI Fragments
+
+## Ingredients Fragment
+
+Responsibilities:
+
+* Holds the existing list of ingredients
+* Create new ingredients and stores relevant data
+* Allows the user to edit existing ingredients
+* Allows the deletion of existing ingredients
+
+Collaborators:
+* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+* [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
+* [Edit Ingredient Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-ingredient-fragment)
+

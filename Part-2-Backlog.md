@@ -5,8 +5,21 @@
 * Risk level: Low (L), Medium (M), High (H)
 
 ## Ingredients storage
-(US 01.01.01, US 01.02.01, US 01.04.01, US 01.05.01)
-The user can add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. He can view an ingredient and its details. He can also delete an ingredient and see a list of my ingredients.
+* US 01.01.01 (H)
+As a meal planner, I want to add an ingredient, with a brief description, best before date, location, amount, unit, and ingredient category. 
+Story size:   3                  Risk level: M
+* US 01.02.01 (H)
+As a meal planner, I want to view an ingredient and its details.
+Story size: 1                    Risk level: L
+* US 01.03.01 (F)
+As a meal planner, I want to edit the details of an ingredient.
+Story size:   2                 Risk level: M
+* US 01.04.01 (H)
+As a meal planner, I want to delete an ingredient.
+Story size:  2                   Risk level: L
+* US 01.05.01 (H)
+As a meal planner, I want to see a list of my ingredients.
+Story size:  2                   Risk level: M
 
 ## Recipes
 * US 02.01.01  (H)

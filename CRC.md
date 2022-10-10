@@ -33,7 +33,8 @@ Collaborators:
 ## Ingredient List
 
 Responsibilities:
-* Stores a list of ingredients to display separately
+* Stores a list of ingredients to display separately,
+the list should display some key elements from:
   * brief description
   * best before date
   * location
@@ -54,6 +55,30 @@ Responsibilities:
 Collaborators:
 * [Edit Ingredient Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-ingredient-fragment)
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+
+## Recipe List
+
+Responsibilities:
+*Stores a list of recipes to display separately,
+the list should display some key elements from:
+  * title
+  * preparation time
+  * number of servings
+  * recipe category
+  * comments
+  * photograph
+  * list of ingredients
+*Allows recipes to be added to the list
+*Allows recipes to be deleted from the list
+* Overflow menu
+  * View Recipe button
+  * Edit Recipe button
+    * [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
+  * Delete Recipe button
+
+Collaborators:
+* [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
+* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
 
 ## Edit Ingredient Fragment
 Responsibilities:

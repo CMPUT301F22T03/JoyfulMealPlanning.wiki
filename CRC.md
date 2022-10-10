@@ -38,9 +38,13 @@ Responsibilities:
   * amount
   * unit
   * ingredient category
+
+* Allows ingredients to be added to the list
+
 * Overflow menu
   * View Ingredient button
   * Edit Ingredient button
     * Edit Ingredient Fragment
   * Delete Ingredient button
-  
+
+* Allows ingredients to be deleted from the list

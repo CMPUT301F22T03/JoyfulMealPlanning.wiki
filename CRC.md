@@ -26,4 +26,4 @@ Responsibilities:
   
 
 Collaborators:
-* ABC
+* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)

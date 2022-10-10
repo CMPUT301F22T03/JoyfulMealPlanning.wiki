@@ -7,5 +7,6 @@ Welcome to the JoyfulMealPlanning wiki!
 | Zhaoqi Ma  | zm5  | zm5@ualberta.ca |
 | Mashiad Hasan | mashiad | mashiad@ualberta.ca|
 | Xiangxu Meng | xiangxu | xiangxu@ualberta.ca|
+| Yuxuan Yang | yang28 | yang28@ualberta.ca|
 # Meeting Time
 * [2022.10.07](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/Meeting-@-2022.10.07)

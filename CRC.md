@@ -44,7 +44,7 @@ Responsibilities:
 * Overflow menu
   * View Ingredient button
   * Edit Ingredient button
-    * Edit Ingredient Fragment
+    * [Edit Ingredient Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-ingredient-fragment)
   * Delete Ingredient button
 
 * Allows ingredients to be deleted from the list

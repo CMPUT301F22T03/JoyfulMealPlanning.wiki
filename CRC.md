@@ -9,10 +9,28 @@ Responsibilities:
   * unit
   * ingredient category
 
+|Ingredient|
+| Responsibility | Collaborators |
+| --- | --- |
+| `git status` | List all *new or modified* files |
+| `git diff` | Show file differences that **haven't been** staged |
 
 Collaborators:
 * [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
 * [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
+
+
+|## Ingredient|
+| Responsibility | Collaborators |
+| --- | --- |
+|* Maintain details of an ingredient |* [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
+|  * brief description |
+|  * best before date |
+|  * location |
+|  * amount |
+|  * unit |
+|  * ingredient category |
+
 
 ## Recipe
 Responsibilities:

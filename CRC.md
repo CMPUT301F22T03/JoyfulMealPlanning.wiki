@@ -23,13 +23,13 @@ Collaborators:
 |## Ingredient|
 | Responsibility | Collaborators |
 | --- | --- |
-|* Maintain details of an ingredient |* [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
-|  * brief description |
-|  * best before date |
-|  * location |
-|  * amount |
-|  * unit |
-|  * ingredient category |
+|Maintain details of an ingredient:
+* brief description
+* best before date
+* location
+* amount
+* unit
+* ingredient category |* [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
 
 
 ## Recipe

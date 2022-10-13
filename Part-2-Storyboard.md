@@ -1,5 +1,10 @@
 Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/FepMYj8bev81tocfxkyGOU/CMPUT-301-Project?node-id=19%3A64)
 
+# Overall UI design.
+![b8c82678-6d9c-46ed-b288-20fe1e002bc7](https://user-images.githubusercontent.com/114450912/195720555-07ca4f9a-9358-4704-a9e0-7d41a7b56021.png)
+
+
+
 # 2022/10/8
 * Figma project is created. (By Fan Zhu)
 * Two basic versions of storyboards are created.
@@ -31,6 +36,6 @@ Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/Fep
 
 # 2022/10/13
 * Add the instruction of return button in the frame of recipe's detail.
-
+![b8c82678-6d9c-46ed-b288-20fe1e002bc7](https://user-images.githubusercontent.com/114450912/195720555-07ca4f9a-9358-4704-a9e0-7d41a7b56021.png)
 
 

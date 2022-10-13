@@ -29,5 +29,8 @@ Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/Fep
 
 ![image](https://user-images.githubusercontent.com/114535698/195690593-3af2e2b4-fd43-44c5-bbc0-9db544b9a0c4.jpg)
 
+# 2022/10/13
+* Add the instruction of return button in the frame of recipe's detail.
+
 
 

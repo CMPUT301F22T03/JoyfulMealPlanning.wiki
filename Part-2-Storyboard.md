@@ -5,14 +5,14 @@ Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/Fep
 * Two basic versions of storyboards are created.
 
 * Fan Zhu's version:
-[Fan zhu's version at 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=0%3A1):
+[Fan zhu's version on 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=0%3A1):
 ![image](https://user-images.githubusercontent.com/114450912/195469752-5fa834bb-846e-4d2e-b522-7563941d2706.png)
 * Qiaosong's version:
-[Qiaosong's version at 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=19%3A64):
+[Qiaosong's version on 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=19%3A64):
 ![image](https://user-images.githubusercontent.com/114450912/195469781-997a0881-ef92-47e6-b936-86a10188b7a3.png)
 
 # 2022/10/10
-* More details updated in the 1st version. (By Yuxuan Yang and Fan Zhu).[Fan Zhu's version at 2022/10/10](https://www.figma.com/file/W73CGtZguwDbd2Ro8C7xIG/CMPUT-301-Project-(Copy4)?node-id=0%3A1)
+* More details updated in the 1st version. (By Yuxuan Yang and Fan Zhu).[Fan Zhu's version on 2022/10/10](https://www.figma.com/file/W73CGtZguwDbd2Ro8C7xIG/CMPUT-301-Project-(Copy4)?node-id=0%3A1)
 ![image](https://user-images.githubusercontent.com/114450912/195469281-58a7f1d1-5ccc-4994-9cca-5113164f6a9c.png)
 
 # 2022/10/11
@@ -20,7 +20,7 @@ Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/Fep
 
 # 2022/10/12
 * Qiaosong's version is updated.
-[qiaosong's version at 2022/10/12](https://www.figma.com/file/W73CGtZguwDbd2Ro8C7xIG/CMPUT-301-Project-(Copy4))
+[qiaosong's version on 2022/10/12](https://www.figma.com/file/W73CGtZguwDbd2Ro8C7xIG/CMPUT-301-Project-(Copy4))
 
 * Added the interactive interface for sorting in Ingredient interface, Recipe interface and Shopping interface. (By Qiaosong Deng)
 * Added a sample image in Recipe Details interface.(By Qiaosong Deng)

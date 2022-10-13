@@ -2,7 +2,7 @@
 ***
 Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/FepMYj8bev81tocfxkyGOU/CMPUT-301-Project?node-id=19%3A64)
 
-# Overall UI design.
+# Overall UI Design.
 ![b8c82678-6d9c-46ed-b288-20fe1e002bc7](https://user-images.githubusercontent.com/114450912/195720555-07ca4f9a-9358-4704-a9e0-7d41a7b56021.png)
 
 

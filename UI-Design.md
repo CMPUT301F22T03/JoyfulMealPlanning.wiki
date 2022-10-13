@@ -2,10 +2,11 @@
 
 * 2022/10/8
 Create the UI design file.(By Fan Zhu)
-Two basic version of UI are created[Two version of basic UI design at 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=0%3A1)
-Fan zhu's version:
+Two basic version of UI are created.
+
+Fan zhu's version[Fan zhu's version at 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=0%3A1):
 ![image](https://user-images.githubusercontent.com/114450912/195469752-5fa834bb-846e-4d2e-b522-7563941d2706.png)
-Qiaosong's version:
+Qiaosong's version[Qiaosong's version at 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=19%3A64):
 ![image](https://user-images.githubusercontent.com/114450912/195469781-997a0881-ef92-47e6-b936-86a10188b7a3.png)
 
 * 2022/10/10

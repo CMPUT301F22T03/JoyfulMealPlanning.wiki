@@ -26,5 +26,8 @@ Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/Fep
 * Added a sample image in Recipe Details interface.(By Qiaosong Deng)
 * Added many sample dates in all list views. (By Qiaosong Deng)
 * Added instructions to all the user actions. (By Qiaosong Deng)
-![image](https://user-images.githubusercontent.com/114450912/195469144-0f00b4a5-ad58-4215-bd38-2118c36a9f6c.png)
+
+![image](https://user-images.githubusercontent.com/114535698/195690593-3af2e2b4-fd43-44c5-bbc0-9db544b9a0c4.jpg)
+
+
 

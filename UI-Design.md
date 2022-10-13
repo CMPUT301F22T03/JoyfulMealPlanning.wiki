@@ -17,9 +17,10 @@ Update more details in 1st version.(By Yuxuan Yang and Fan Zhu).[FanZhu's versio
 The basic framework and style were determined.(By entail team.)
 * 2022/10/12
 Qiaosong's version is updated.[qiaosong's version at 2022/10/12](https://www.figma.com/file/W73CGtZguwDbd2Ro8C7xIG/CMPUT-301-Project-(Copy4))
+
 Add the interactive interface for sorting in Ingredient interface, Recipe interface and Shopping interface.(By Qiaosong Deng)
 Add sample image in Recipe Details interface.(By Qiaosong Deng)
-Add sample date in all list view. (By Qiaosong Deng)
-Add detailed operations' instruction (By Qiaosong Deng)
+Add sample date in all list view.(By Qiaosong Deng)
+Add detailed operations' instruction.(By Qiaosong Deng)
 ![image](https://user-images.githubusercontent.com/114450912/195469144-0f00b4a5-ad58-4215-bd38-2118c36a9f6c.png)
 

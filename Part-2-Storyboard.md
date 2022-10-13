@@ -5,7 +5,7 @@ Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/Fep
 * Two basic versions of storyboards are created.
 
 * Fan Zhu's version:
-[Fan zhu's version on 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=0%3A1):
+[Fan Zhu's version on 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=0%3A1):
 ![image](https://user-images.githubusercontent.com/114450912/195469752-5fa834bb-846e-4d2e-b522-7563941d2706.png)
 * Qiaosong's version:
 [Qiaosong's version on 2022/10/8](https://www.figma.com/file/ODfNM3XS5ZSbGMJZScX8he/CMPUT-301-Project-(Copy-2)?node-id=19%3A64):

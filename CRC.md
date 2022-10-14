@@ -10,15 +10,19 @@
 ## Recipe
 | Responsibility | Collaborators |
 | --- | --- |
-|Maintain details of a recipe: title, preparation time, number of servings, recipe category, comments, photograph, list of ingredients | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) |
-|title | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|Maintain details of a recipe: title, preparation time, number of servings, recipe category, comments, photograph, list of ingredients | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
 
 
 ## Meal Plan
 | Responsibility | Collaborators |
 | --- | --- |
-|Maintain details of a meal plan: title, list of recipes, amount of each recipe, list of ingredients| [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
-|title | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|Maintain details of a meal plan: title, list of recipes, amount of each recipe, list of ingredients| [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+
+
+## Photo
+| Responsibility | Collaborators |
+| --- | --- |
+|Holds data for a digital image|
 
 
 # Controller Classes
@@ -35,11 +39,10 @@
 ## Ingredient DB Controller
 | Responsibility | Collaborators |
 | --- | --- |
-|Add an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) to FireStore DB| [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
-|Remove an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) to FireStore DB | 
+|Add an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) to FireStore DB | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|Remove an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) in FireStore DB | 
 |Update an existing [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) in FireStore DB |
 |Return each [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) stored inside the DB |
-
 
 
 ## Recipe Controller
@@ -51,6 +54,15 @@
 |Return each individual [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) inside the list |
 
 
+## Recipe DB Controller
+| Responsibility | Collaborators |
+| --- | --- |
+|Add a [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) to FireStore DB | [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
+|Remove a [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) in FireStore DB  | 
+|Update an existing [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) in FireStore DB |
+|Return each [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) stored inside the DB |
+
+
 ## Meal Plan Controller
 | Responsibility | Collaborators |
 | --- | --- |
@@ -58,6 +70,15 @@
 |Synchronize with meal plan database | [Meal Plan DB Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-db-controller) |
 |The list can be sorted using [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) title, preparation time, number of servings, or recipe category|
 |Return each individual [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) inside the list|
+
+
+## Meal Plan DB Controller
+| Responsibility | Collaborators |
+| --- | --- |
+|Add a [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) to FireStore DB | [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) |
+|Remove a [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) in FireStore DB  | 
+|Update an existing [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) in FireStore DB |
+|Return each [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) stored inside the DB |
 
 
 ## Shopping List Controller
@@ -70,111 +91,22 @@
 |The list can be sorted using [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) description or category|
 
 
+## Photo Controller
+| Responsibility | Collaborators |
+| --- | --- |
+|Lets the user select a photo from the file path and store it as a [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) object| [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) |
+|Lets the user delete or replace an existing [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) |
+|Attaches the photo to [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
 
-
-## Edit Ingredient Fragment
-Responsibilities:
-* Automatically determines whether this fragment is used to edit existing or add a new ingredient.
-* Displays existing details of the selected [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) object if in edit mode.
-* Returns a complete [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) if this fragment is in add mode.
-* Allows user input to edit ingredient details
-  * brief description
-  * best before date
-  * location
-  * amount
-  * unit
-  * ingredient category
-* Perform validation of the ingredient details
-  * Ensure description is less than 30 characters.
-  * Ensure location, category and unit are less than 20 characters.
-  * Ensure best before date is a valid date.
-  * Ensure amount is a valid Double.
-* Returns a complete [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) if this fragment is in add mode.
-
-Collaborators:
-* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
-* [Ingredient Activity](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-activity)
-
-## Edit Recipe Fragment
-Responsibilities:
-* Automatically determines whether this fragment is used to edit existing or add a new ingredient.
-* Displays existing details of the selected [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) object if in edit mode.
-* Allows user input to edit recipe details
-  * title
-  * preparation time
-  * number of servings
-  * recipe category
-  * comments
-  * photograph
-* Allows the user to select multiple items from [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
-* Perform validation of the recipe details
-  * Ensure title is less than 30 characters.
-  * Ensure preparation time is a valid time.
-  * Ensure number of servings is a valid integer.
-  * Ensure category is less than 20 characters.
-  * Ensure comments is less than 1000 characters.
-  * Ensure photograph is selected from a file path and is a valid image file (.jpg, .png)
-* Returns a complete [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) object if this fragment is in add mode.
-
-Collaborators:
-* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
-* [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo)
-* [Recipe Activity](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-activity)
-
-## Edit Meal Plan Fragment
-Responsibilities:
-* Automatically determines whether this fragment is used to edit existing or add a new ingredient.
-* Displays existing details of the selected [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) object if in edit mode.
-* Allows user input to edit recipe details
-  * title
-  * amount of each recipe
-* Allows the user to select multiple items from [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
-* Allows the user to select multiple items from [Recipe List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-list)
-* Perform validation of the recipe details
-  * Ensure title is less than 30 characters.
-  * Ensure recipe amount is a valid integer.
-* Returns a complete [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) object if this fragment is in add mode.
-
-Collaborators:
-* [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan)
-* [Meal Plan Activity](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-activity)
-
-
-## View Shopping List Fragment
-Responsibility:
-* Automatically determines whether this fragment is used to view existing or add a picked-up new ingredient.
-* Allows the user to view ingredient details if in view mode
-  * brief description
-  * best before date
-  * location
-  * amount
-  * unit
-  * ingredient categorydetails
-* Prompts the user to enter deatils for the picked-up ingredient if in add mode
-* Perform validation of the ingredient details
-  * Ensure description is less than 30 characters.
-  * Ensure location, category and unit are less than 20 characters.
-  * Ensure best before date is a valid date.
-  * Ensure amount is a valid Double.
-* Returns a complete [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) object if this fragment is in add mode.
-
-Collaborators:
-* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
-* [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
-* [Shopping List Activity](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#shopping-list-activity)
-
-
-## Photo
-Responsibilities:
-
-* Maintains data for a digital image
-
-Collaborators:
-* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
 
 # View Classes
-
 ## Ingredients Activity
+| Responsibility | Collaborators |
+| --- | --- |
+|Displays the local ingredients list | [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
+|Allows the user to add an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)  |
+|Attaches the photo to [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | 
+
 
 Responsibilities:
 * Displays the existing list of ingredients

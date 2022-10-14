@@ -23,7 +23,7 @@ Collaborators:
 |## Ingredient|
 | Responsibility | Collaborators |
 | --- | --- |
-|Maintain below details of an ingredient: |[Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
+|Maintain below details of an ingredient: |
 |brief description |
 |best before date |
 |location |
@@ -52,7 +52,7 @@ Collaborators:
 |## Recipe|
 | Responsibility | Collaborators |
 | --- | --- |
-|Maintain below details of a recipe: |[Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller) |
+|Maintain below details of a recipe: | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) |
 |title | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
 |preparation time |
 |number of servings |

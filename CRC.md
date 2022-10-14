@@ -106,21 +106,16 @@
 |Displays the local ingredients list | [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
 |Allows the user to add an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)  |
 |Attaches the photo to [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | 
-|Allows the deletion of existing ingredients|
+|Allows the deletion of existing ingredient(s)|
 
 
 ## Recipe Activity
 
 | Responsibilities | Collaborators |
-|Displays the existing list of recipes|
-|Allows the user to add a new recipe| [Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller)
-
-* Allows the deletion of existing recipe
-* Changes should be synchronized to FireStore and [Recipe List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-list)
-
-Collaborators:
-* [Recipe List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-list)
-* [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
+| --- | --- |
+|Displays the existing list of recipes| [Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller) 
+|Allows the user to add a new [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
+|Allows the deletion of existing recipe(s)|
 
 
 ## Meal Plan Activity

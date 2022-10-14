@@ -120,10 +120,9 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
+|Allows the user to add a new [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan), choosing from either ingredients storage or recipes|
 |Displays the existing list of recipes| [Meal Plan Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-controller) |
 |Displays the existing ingredients list|
-|Allows the user to add a new meal plan [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan), choosing from either ingredients storage or recipes|
-
 
 
 

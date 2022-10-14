@@ -5,26 +5,15 @@
 | Responsibility | Collaborators |
 | --- | --- |
 |Maintain details of an ingredient: brief description, best before date, location, amount, unit, ingredient category|
-|brief description |
-|best before date |
-|location |
-|amount |
-|unit |
-|ingredient category |
+
 
 
 
 ## Recipe
 | Responsibility | Collaborators |
 | --- | --- |
-|Maintain below details of a recipe: | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) |
+|Maintain details of a recipe: title, preparation time, number of servings, recipe category, comments, photograph, list of ingredients | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) |
 |title | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
-|preparation time |
-|number of servings |
-|recipe category |
-|comments |
-|photograph |
-|list of ingredients|
 
 
 

@@ -1,23 +1,4 @@
 # Data Model
-## Ingredient
-Responsibilities:
-* Maintain details of an ingredient
-  * brief description
-  * best before date
-  * location
-  * amount
-  * unit
-  * ingredient category
-
-|Ingredient|
-| Responsibility | Collaborators |
-| --- | --- |
-| `git status` | List all *new or modified* files |
-| `git diff` | Show file differences that **haven't been** staged |
-
-Collaborators:
-* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
-* [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
 
 
 |## Ingredient|

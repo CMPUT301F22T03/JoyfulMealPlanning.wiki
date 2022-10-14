@@ -47,6 +47,22 @@ Collaborators:
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
 * [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo)
 
+
+
+|## Recipe|
+| Responsibility | Collaborators |
+| --- | --- |
+|Maintain below details of a recipe: |[Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller) |
+|title | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|preparation time |
+|number of servings |
+|recipe category |
+|comments |
+|photograph |
+|list of ingredients|
+
+
+
 ## Meal Plan
 Responsibilities:
 * Maintain details of a meal plan
@@ -58,6 +74,9 @@ Responsibilities:
 Collaborators:
 * [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
 * [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+
+
+
 
 
 ## Ingredient List

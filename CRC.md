@@ -7,8 +7,6 @@
 |Maintain details of an ingredient: brief description, best before date, location, amount, unit, ingredient category|
 
 
-
-
 ## Recipe
 | Responsibility | Collaborators |
 | --- | --- |
@@ -30,66 +28,38 @@
 | --- | --- |
 |Hold a local list of [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
 |Synchronize with ingredient database | [Ingredient DB Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-db-controller) |
-|The list can be sorted using description, best before date, location, and ingredient category|
-
+|The list can be sorted using [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) description, best before date, location, and ingredient category|
+|Return each individual [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) inside the list |
 
 ## Recipe Controller
 | Responsibility | Collaborators |
 | --- | --- |
 |Hold a local list of [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
 |Synchronize with recipe database | [Recipe DB Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-db-controller) |
-|The list can be sorted using title, preparation time, number of servings, or recipe category|
+|The list can be sorted using [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) title, preparation time, number of servings, or recipe category|
+|Return each individual [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) inside the list |
 
 
-Responsibilities:
-*Stores a list of meal plans to display separately,
-the list should display some key elements from:
-  * title
-  * preparation time
-  * number of servings
-  * recipe category
-  * comments
-  * photograph
-  * list of ingredients
-*Allows recipes to be added to the list
-*Allows recipes to be deleted from the list
-* Overflow menu
-  * View Recipe button
-  * Edit Recipe button
-    * [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
-  * Delete Recipe button
-* Allows sorting using different [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) attributes.
-
-Collaborators:
-* [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
-* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
-* [Recipe Activity](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-activity)
+## Meal Plan Controller
+| Responsibility | Collaborators |
+| --- | --- |
+|Hold a local list of [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) | [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) |
+|Synchronize with meal plan database | [Meal Plan DB Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-db-controller) |
+|The list can be sorted using [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) title, preparation time, number of servings, or recipe category|
+|Return each individual [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) inside the list|
 
 
-## Meal Plan List
-Responsibilities:
-*Stores a list of recipes to display separately,
-the list should display some key elements from:
-  * title
-  * list of recipes 
-  * amount of each recipe
-  * list of ingredients
-*Allows meal plan to be added to the list
-*Allows meal plan to be deleted from the list
-* Overflow menu
-  * View meal plan button
-  * Edit meal plan button
-    * [Edit Meal Plan Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-meal-plan-fragment)
-  * Delete meal plan button
-
-Collaborators:
-* [Edit Meal Plan Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-meal-plan-fragment)
-* [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan)
-* [Meal Plan Activity](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-activity)
+## Shopping List Controller
+| Responsibility | Collaborators |
+| --- | --- |
+|Create a shopping list that holds the needed [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) and the amount of each [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)|
+|Get the ingredients and their counts from each [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) inside [Meal Plan Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-controller) | [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) |
+|Get each [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) inside [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) and its count| [Meal Plan Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-controller) |
+|Calculate the difference between ingredient counts |
 
 
+|The list can be sorted using [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) title, preparation time, number of servings, or recipe category|
 
-## Shopping List
 Responsibilities:
 * Display a list of ingredients that need to be purchased based on the difference between the storage amount and meal plan.
 * Amount of items inside the list can be decreased and items get deleted once the amount reaches 0.

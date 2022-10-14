@@ -2,9 +2,7 @@
 ***
 # Overall UI Design.
 * Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/FepMYj8bev81tocfxkyGOU/CMPUT-301-Project?node-id=19%3A64)
-![b8c82678-6d9c-46ed-b288-20fe1e002bc7](https://user-images.githubusercontent.com/114450912/195720555-07ca4f9a-9358-4704-a9e0-7d41a7b56021.png)
-
-
+![image](https://user-images.githubusercontent.com/114450912/195946051-641ee1c9-8b25-4b9b-97ba-4455b142b84b.png)
 
 # 2022/10/8 Update log
 * Figma project is created. (By Fan Zhu)
@@ -36,5 +34,10 @@
 ![image](https://user-images.githubusercontent.com/114535698/195690593-3af2e2b4-fd43-44c5-bbc0-9db544b9a0c4.jpg)
 
 # 2022/10/13 Update log
-* Add the instruction of return button in the frame of recipe's detail.
+* Add the instruction of return button in the frame of recipe's detail.(By Qiaosong Deng)
 ![b8c82678-6d9c-46ed-b288-20fe1e002bc7](https://user-images.githubusercontent.com/114450912/195720555-07ca4f9a-9358-4704-a9e0-7d41a7b56021.png)
+
+# 2022/10/14 Update log
+* Add Stories(Issues) on board.(By Qiaosong Deng)
+![image](https://user-images.githubusercontent.com/114450912/195946069-a83e9f57-6b14-47cb-81b1-0a52123ce07c.png)
+

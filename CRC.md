@@ -1,7 +1,7 @@
-# Model Class
+# Model Classes
 
 
-##Ingredient
+## Ingredient
 | Responsibility | Collaborators |
 | --- | --- |
 |Maintain below details of an ingredient: |
@@ -38,23 +38,16 @@
 |list of ingredients |
 
 
-Responsibilities:
-* Maintain details of a meal plan
-  * title
-  * list of recipes 
-  * amount of each recipe
-  * list of ingredients
-
-Collaborators:
-* [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
-* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
+#Controller Classes
+## Ingredient Controller
+| Responsibility | Collaborators |
+| --- | --- |
+|Hold a local list of [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|Synchronize with ingredient database | [Ingredient DB Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|The list can be sorted using description, best before date, location, and ingredient category|
 
 
-
-
-
-## Ingredient List
-
+##
 Responsibilities:
 * Stores a list of ingredients to display separately,
 the list should display some key elements from:

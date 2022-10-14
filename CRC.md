@@ -128,13 +128,12 @@
 
 ## Shopping List Activity
 
-Responsibilities:
+| Responsibilities | Collaborators |
+| --- | --- |
 
-* Displays the existing shopping
-* Allows the user to view details of an ingredient via [View Shopping List Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#view-shopping-list-fragment)
-* Allows the user to pick up ingredients and store them in the ingredient list via [View Shopping List Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#view-shopping-list-fragment)
+|Displays the shopping list| [Shopping List Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#shopping-list-controller)|
+|Displays the existing ingredients list|
+|Allows the user to view details of an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)| [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
+|Allows the user to store ingredients in the ingredient storage|
 
-Collaborators:
-* [Shopping List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#shopping-list)
-* [Ingredient List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-list)
-* [View Shopping List Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#view-shopping-list-fragment)
+

@@ -111,10 +111,10 @@
 
 ## Recipe Activity
 
-Responsibilities:
-* Displays the existing list of recipes
-* Allows the user to add a new recipe via [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
-* Allows the user to edit existing recipe via [Edit Recipe Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-recipe-fragment)
+| Responsibilities | Collaborators |
+|Displays the existing list of recipes|
+|Allows the user to add a new recipe| [Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller)
+
 * Allows the deletion of existing recipe
 * Changes should be synchronized to FireStore and [Recipe List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-list)
 

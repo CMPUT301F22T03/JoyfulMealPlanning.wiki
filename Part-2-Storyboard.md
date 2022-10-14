@@ -2,7 +2,7 @@
 ***
 # Overall UI Design.
 * Link to our Figma project: [CMPUT-301-Project-UI](https://www.figma.com/file/FepMYj8bev81tocfxkyGOU/CMPUT-301-Project?node-id=19%3A64)
-![image](https://user-images.githubusercontent.com/114450912/195946271-0e6b8cdf-8011-4092-8329-9e9fbd40b2da.png)
+![f205797d-ca43-4747-85b9-fb3d0890150b](https://user-images.githubusercontent.com/114450912/195946490-41adfa91-7ff9-4fed-9270-4543d050b7a8.png)
 
 # 2022/10/8 Update log
 * Figma project is created. (By Fan Zhu)

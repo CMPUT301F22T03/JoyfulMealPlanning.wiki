@@ -76,8 +76,6 @@
 | Responsibilities | Collaborators |
 | --- | --- |
 |Add a [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) to FireStore DB | [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) |
-|Remove a [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) in FireStore DB  | 
-|Update an existing [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) in FireStore DB |
 |Return each [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) stored inside the DB |
 
 
@@ -113,22 +111,21 @@
 
 | Responsibilities | Collaborators |
 | --- | --- |
-|Displays the existing list of recipes| [Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller) 
+|Displays the existing list of recipes| [Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller) |
 |Allows the user to add a new [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
 |Allows the deletion of existing recipe(s)|
 
 
 ## Meal Plan Activity
-Responsibilities:
-* Displays the existing list of recipes
-* Allows the user to add a new meal plan via [Edit Meal Plan Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-meal-plan-fragment)
-* Allows the user to edit existing meal plan via [Edit Meal Plan Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-meal-plan-fragment)
-* Allows the deletion of existing meal plan
-* Changes should be synchronized to FireStore and [Meal Plan List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-list)
 
-Collaborators:
-* [Meal Plan List](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-list)
-* [Edit Meal Plan Fragment](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#edit-meal-plan-fragment)
+| Responsibilities | Collaborators |
+| --- | --- |
+|Displays the existing list of recipes| [Meal Plan Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-controller) |
+|Displays the existing ingredients list|
+|Allows the user to add a new meal plan [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan), choosing from either ingredients storage or recipes|
+
+
+
 
 ## Shopping List Activity
 

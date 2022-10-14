@@ -4,7 +4,7 @@
 ## Ingredient
 | Responsibility | Collaborators |
 | --- | --- |
-|Maintain below details of an ingredient: |
+|Maintain details of an ingredient: brief description, best before date, location, amount, unit, ingredient category|
 |brief description |
 |best before date |
 |location |

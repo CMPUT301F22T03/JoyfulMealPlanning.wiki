@@ -1,5 +1,5 @@
 # PART 2 Backlog
-[Part 2 Backlog](https://github.com/orgs/CMPUT301F22T03/projects/1)
+Link to the project board: [Part 2 Backlog](https://github.com/orgs/CMPUT301F22T03/projects/1)
 * (H) - User stories to be finished before the halfway checkpoint
 * (F) - User stories to be finished before the final checkpoint
 * Story points (numerical scale): 1 - 5

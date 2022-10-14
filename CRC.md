@@ -1,7 +1,7 @@
-# Data Model
+# Model Class
 
 
-|## Ingredient|
+##Ingredient
 | Responsibility | Collaborators |
 | --- | --- |
 |Maintain below details of an ingredient: |
@@ -13,24 +13,8 @@
 |ingredient category |
 
 
+
 ## Recipe
-Responsibilities:
-* Maintain details of a recipe
-  * title
-  * preparation time
-  * number of servings
-  * recipe category
-  * comments
-  * photograph
-  * list of ingredients
-  
-Collaborators:
-* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
-* [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo)
-
-
-
-|## Recipe|
 | Responsibility | Collaborators |
 | --- | --- |
 |Maintain below details of a recipe: | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) |
@@ -45,6 +29,15 @@ Collaborators:
 
 
 ## Meal Plan
+| Responsibility | Collaborators |
+| --- | --- |
+|Maintain below details of a meal plan: | [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
+|title | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|list of recipes |
+|amount of each recipe |
+|list of ingredients |
+
+
 Responsibilities:
 * Maintain details of a meal plan
   * title

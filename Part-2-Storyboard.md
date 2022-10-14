@@ -39,5 +39,4 @@
 
 # 2022/10/14 Update log
 * Add Stories(Issues) on board.(By Qiaosong Deng)
-![image](https://user-images.githubusercontent.com/114450912/195946265-a946324d-50fe-4129-9d6a-9724cb2723c3.png)
-
+![f205797d-ca43-4747-85b9-fb3d0890150b](https://user-images.githubusercontent.com/114450912/195946534-df8f9eb0-a721-405e-be62-bab25dde4cc0.png)

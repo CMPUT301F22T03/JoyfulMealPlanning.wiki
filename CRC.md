@@ -21,7 +21,7 @@
 |title | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
 
 
-#Controller Classes
+# Controller Classes
 
 ## Ingredient Controller
 | Responsibility | Collaborators |
@@ -172,7 +172,7 @@ Responsibilities:
 Collaborators:
 * [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe)
 
-# UI Activities
+# View Classes
 
 ## Ingredients Activity
 

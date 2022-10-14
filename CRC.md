@@ -31,6 +31,17 @@
 |The list can be sorted using [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) description, best before date, location, and ingredient category|
 |Return each individual [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) inside the list |
 
+
+## Ingredient DB Controller
+| Responsibility | Collaborators |
+| --- | --- |
+|Add an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) to FireStore DB| [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|Remove an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) to FireStore DB | 
+|Update an existing [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) in FireStore DB |
+|Return each [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) stored inside the DB |
+
+
+
 ## Recipe Controller
 | Responsibility | Collaborators |
 | --- | --- |
@@ -54,20 +65,12 @@
 | --- | --- |
 |Create a shopping list that holds the needed [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) and the amount of each [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)|
 |Get the ingredients and their counts from each [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) inside [Meal Plan Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-controller) | [Meal Plan](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan) |
-|Get each [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) inside [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) and its count| [Meal Plan Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-controller) |
-|Calculate the difference between ingredient counts |
+|Get each [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) inside [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) and its count| [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
+|Calculate the difference between ingredient counts | [Meal Plan Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#meal-plan-controller) |
+|The list can be sorted using [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) description or category|
 
 
-|The list can be sorted using [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) title, preparation time, number of servings, or recipe category|
 
-Responsibilities:
-* Display a list of ingredients that need to be purchased based on the difference between the storage amount and meal plan.
-* Amount of items inside the list can be decreased and items get deleted once the amount reaches 0.
-* Allows sorting using different [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) attributes.
-
-Collaborators:
-* [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)
-* [Shopping List Activity](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#shopping-list-activity)
 
 ## Edit Ingredient Fragment
 Responsibilities:

@@ -16,7 +16,7 @@
 ## Meal Plan
 | Responsibilities | Collaborators |
 | --- | --- |
-|Maintain details of a meal plan: title, list of recipes, amount of each recipe, list of ingredients| [Recipe,ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|Maintain details of a meal plan: title, list of recipes, amount of each recipe, list of ingredients| [Recipe,Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
 
 
 ## Photo

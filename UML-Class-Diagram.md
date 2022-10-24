@@ -1,1 +1,2 @@
 # **UML Class Diagram**
+![UML Diagram - Joyful Meal Planning](https://user-images.githubusercontent.com/71693974/197627400-c81f1bee-e622-499a-bf89-3bfbf1698ebc.png)

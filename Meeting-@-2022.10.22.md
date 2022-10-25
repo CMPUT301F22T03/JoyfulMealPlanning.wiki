@@ -20,8 +20,9 @@
 
 
 
-	
-2. Mashiad Hasan took the meeting minutes
+2. All team members agreed to update the UML & CRC cards regularly to better reflect the object-oriented design being followed.	
+3. Zhaoqi Ma suggested that team members who are responsible for a whole part of user stories (e.g. Ingredients) should work closely together, so that each of those user stories would have greater consistency.
+3. Mashiad Hasan took the meeting minutes
 
 # Action Log:
 1. The work distribution for the upcoming sprint is decided and recorded in this meeting log.

@@ -11,12 +11,12 @@
 
 # Discussion log:
 1. The group decided on the work distribution as outlined below:
-*                  Fan Zhu: A preliminary UML & US 01.02.01
-*                  Mashiad Hasan: US 01.01.01
-*                  Zhaoqi Ma: US 02.04.01  
-*                  Qiaosong Deng: US 02.07.01 & US 02.06.01
-*                  Yuxuan Yang: US 01.01.04 and the preliminary UML
-*                  Xiangxu Meng: 01.05.01 
+> *                  Fan Zhu: A preliminary UML & US 01.02.01
+> *                  Mashiad Hasan: US 01.01.01
+> *                  Zhaoqi Ma: US 02.04.01  
+> *                  Qiaosong Deng: US 02.07.01 & US 02.06.01
+> *                  Yuxuan Yang: US 01.01.04 and the preliminary UML
+> *                  Xiangxu Meng: 01.05.01 
 
 
 

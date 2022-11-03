@@ -103,7 +103,6 @@
 | --- | --- |
 |Displays the local ingredients list | [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
 |Allows the user to add an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)  |
-
 |Allows the deletion of existing ingredient(s)|
 
 

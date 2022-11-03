@@ -103,7 +103,7 @@
 | --- | --- |
 |Displays the local ingredients list | [Ingredient Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient-controller) |
 |Allows the user to add an [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient)  |
-|Attaches the photo to [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | 
+
 |Allows the deletion of existing ingredient(s)|
 
 
@@ -114,7 +114,7 @@
 |Displays the existing list of recipes| [Recipe Controller](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe-controller) |
 |Allows the user to add a new [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) |
 |Allows the deletion of existing recipe(s)|
-
+|Attaches the photo to [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | 
 
 ## Meal Plan Activity
 

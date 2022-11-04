@@ -2,13 +2,13 @@
 
 
 ## Ingredient
-| Ingredient |
-| --- | 
+| Responsibilities | Collaborators |
+| --- | ---|
 |Maintain details of an ingredient: brief description, best before date, location, amount, unit, ingredient category||
 
 
 ## Recipe
-|Recipe ||
+| Responsibilities | Collaborators |
 | --- | --- |
 |Maintain details of a recipe: title, preparation time, number of servings, recipe category, comments, photograph, list of ingredients | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) | 
 
@@ -16,7 +16,8 @@
 ## Meal Plan
 | Responsibilities | Collaborators |
 | --- | --- |
-|Maintain details of a meal plan: title, list of recipes, amount of each recipe, list of ingredients| [Recipe,Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
+|Maintain details of a meal plan: title, list of recipes, amount of each recipe, list of ingredients| [Recipe](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#recipe) | 
+||[Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |
 
 
 ## Photo

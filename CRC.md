@@ -2,8 +2,8 @@
 
 
 ## Ingredient
-| Ingredient ||
-| --- | |
+| Ingredient |
+| --- | 
 |Maintain details of an ingredient: brief description, best before date, location, amount, unit, ingredient category||
 
 
@@ -28,7 +28,7 @@
 # Controller Classes
 
 ## Ingredient Controller
-|Ingredient Controller|
+
 | Responsibilities | Collaborators |
 | --- | --- |
 |Hold a local list of [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) | [Ingredient](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#ingredient) |

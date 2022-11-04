@@ -8,7 +8,7 @@
 
 
 ## Recipe
-| Recipe |    |
+|Recipe ||
 | --- | --- |
 |Maintain details of a recipe: title, preparation time, number of servings, recipe category, comments, photograph, list of ingredients | [Photo](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/CRC#photo) | 
 

@@ -2,7 +2,7 @@
 
 
 ## Ingredient
-| Ingredient |
+| Ingredient ||
 | --- | --- |
 |Maintain details of an ingredient: brief description, best before date, location, amount, unit, ingredient category|
 

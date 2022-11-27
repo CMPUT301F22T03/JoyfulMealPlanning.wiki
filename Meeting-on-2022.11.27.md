@@ -23,12 +23,12 @@ Scenario 1 (Fan show up):
 * Xiangxu - ending the presentation and some of Q&A
 
 Scenario 2 (Fan does not show up):  
-Zhaoqi - Ingredient + Recipe Activity; 
-Mashiad - Presentation intro and end; 
-Qiaosong - ShoppingList Activity; 
-Yuxuan - MealPlan Activity; 
-Xiangxu -  Login Activity + Main Activity; 
-everyone is responsible for Q&A;
+* Zhaoqi - Ingredient + Recipe Activity; 
+* Mashiad - Presentation intro and end; 
+* Qiaosong - ShoppingList Activity; 
+* Yuxuan - MealPlan Activity; 
+* Xiangxu -  Login Activity + Main Activity; 
+* everyone is responsible for Q&A;
 
 ## Action Items
 * Slides for presentation is updated

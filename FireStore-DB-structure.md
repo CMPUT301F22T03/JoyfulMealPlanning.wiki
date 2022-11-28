@@ -1,5 +1,5 @@
 # Meal Plan
-![image](https://user-images.githubusercontent.com/114450912/198506727-58e8946b-fc1e-4393-aa1e-0b0718d6ccef.png)
+![image](https://user-images.githubusercontent.com/114450912/204214016-c0632ecf-c7b0-4a67-b990-379f3f11e39f.png)
 # Ingredient
 ![image](https://user-images.githubusercontent.com/114450912/198451407-d491acdb-f1be-417c-ac9e-040504ecc82e.png)
 # Recipe

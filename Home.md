@@ -13,3 +13,4 @@ Welcome to the JoyfulMealPlanning wiki!
 * [2022.10.22](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/Meeting-on-2022.10.22)
 * [2022.10.29](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/Meeting-on-2022.10.29)
 * [2022.11.17](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/Meeting-on-2022.11.17)
+* [2022.11.27](https://github.com/CMPUT301F22T03/JoyfulMealPlanning/wiki/Meeting-on-2022.11.27)
